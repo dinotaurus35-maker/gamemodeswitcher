@@ -1,0 +1,2 @@
+# gamemodeswitcher
+gamemode
